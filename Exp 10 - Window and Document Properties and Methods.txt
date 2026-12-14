@@ -1,0 +1,38 @@
+Exp 10
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Window and Document Objects</title>
+</head>
+<body>
+    <h1>Window and Document Properties and Methods</h1>
+    <h2>Window Object</h2>
+    <button onclick="windowProperties()">Window Properties</button>
+    <button onclick="windowMethods()">Window Methods</button>
+    <p id="win"></p>
+    <h2>Document Object</h2>
+    <button onclick="documentProperties()">Document Properties</button>
+    <button onclick="documentMethods()">Document Methods</button>
+    <p id="doc"></p>
+    <script>
+        function windowProperties() {
+            document.getElementById("win").innerHTML =
+                "Window Width: " + window.innerWidth + " px<br>" +
+                "Window Height: " + window.innerHeight + " px<br>" +
+                "URL: " + window.location.href;
+        }
+        function windowMethods() {
+            alert("This is a Window alert!");
+            console.log("Window object method executed.");
+        }
+        function documentProperties() {
+            document.getElementById("doc").innerHTML =
+                "Title: " + document.title + "<br>" +
+                "URL: " + document.URL + "<br>" +
+                "Domain: " + document.domain;
+        }
+        function documentMethods() {
+            document.write("Document method write() executed.");
+        }
+    </script>
+</body>    </html>
